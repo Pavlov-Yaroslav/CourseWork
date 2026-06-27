@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="WPFCourseWorkAgain.PatientManagementWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Управление пациентами" 
+        Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen">
+
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="3"/>
+            <Setter Property="Padding" Value="8,4"/>
+        </Style>
+
+        <Style TargetType="TextBlock">
+            <Setter Property="Margin" Value="3"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <!-- Верхняя панель -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Border Grid.Row="0" Background="#4CAF50" Padding="15">
+            <StackPanel>
+                <TextBlock Text="👤 Управление пациентами" 
+                           FontSize="20" FontWeight="Bold" Foreground="White" 
+                           HorizontalAlignment="Center"/>
+                <TextBlock Text="Регистрация, прикрепление, история болезни" 
+                           FontSize="14" Foreground="White" 
+                           HorizontalAlignment="Center" Margin="0,5,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Основное содержимое -->
+        <Grid Grid.Row="1" Margin="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="250"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="300"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- ===== ЛЕВАЯ ПАНЕЛЬ: СПИСОК ПАЦИЕНТОВ ===== -->
+            <Border Grid.Column="0" BorderBrush="#CCCCCC" BorderThickness="1" 
+                    CornerRadius="5" Margin="0,0,5,0">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Border Grid.Row="0" Background="#E8F5E9" CornerRadius="5,5,0,0" 
+                            Padding="10">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Пациенты" FontWeight="Bold" FontSize="16"/>
+                            <Button x:Name="AddPatientBtn" Content="➕" 
+                                    ToolTip="Добавить пациента"
+                                    Width="30" Height="30" Margin="10,0,0,0"
+                                    Click="AddPatientBtn_Click"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Список пациентов -->
+                    <ListView Grid.Row="1" x:Name="PatientsList" 
+                             Margin="5" FontSize="14"
+                             SelectionChanged="PatientsList_SelectionChanged">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Пациент" Width="150" 
+                                              DisplayMemberBinding="{Binding FullName}"/>
+                                <GridViewColumn Header="Возраст" Width="60" 
+                                              DisplayMemberBinding="{Binding Age}"/>
+                                <GridViewColumn Header="Прикреплен" Width="100" 
+                                              DisplayMemberBinding="{Binding InstitutionName}"/>
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+
+                    <!-- Поиск -->
+                    <Border Grid.Row="2" Background="#F5F5F5" BorderBrush="#DDDDDD" 
+                            BorderThickness="0,1,0,0" Padding="5">
+                        <TextBox x:Name="SearchTextBox" 
+                                Text="Поиск пациента..." 
+                                Foreground="Gray"
+                                GotFocus="SearchTextBox_GotFocus"
+                                LostFocus="SearchTextBox_LostFocus"
+                                TextChanged="SearchTextBox_TextChanged"/>
+                    </Border>
+                </Grid>
+            </Border>
+
+            <!-- ===== ЦЕНТРАЛЬНАЯ ПАНЕЛЬ: ИНФОРМАЦИЯ О ПАЦИЕНТЕ ===== -->
+            <Border Grid.Column="1" BorderBrush="#CCCCCC" BorderThickness="1" 
+                    CornerRadius="5" Margin="5">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Заголовок информации -->
+                    <Border Grid.Row="0" Background="#F5F5F5" CornerRadius="5,5,0,0" 
+                            Padding="10">
+                        <TextBlock x:Name="PatientInfoTitle" Text="Выберите пациента" 
+                                   FontWeight="Bold" FontSize="16"/>
+                    </Border>
+
+                    <!-- Информация о пациенте -->
+                    <TabControl Grid.Row="1" Margin="5">
+                        <!-- Основная информация -->
+                        <TabItem Header="👤 Основное">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <StackPanel x:Name="BasicInfoPanel" Margin="15">
+                                    <TextBlock x:Name="NoPatientSelectedText" 
+                                               Text="Выберите пациента из списка слева"
+                                               FontStyle="Italic" Foreground="Gray" 
+                                               HorizontalAlignment="Center" 
+                                               VerticalAlignment="Center" Margin="20"/>
+                                </StackPanel>
+                            </ScrollViewer>
+                        </TabItem>
+
+                        <!-- Добавить эту вкладку в TabControl после "Основное" -->
+                        <TabItem Header="📝 Диагнозы">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <StackPanel x:Name="DiagnosesTabPanel" Margin="15">
+                                    <!-- Кнопка добавления диагноза -->
+                                    <Button x:Name="AddDiagnosisToPatientBtn" Content="➕ Добавить диагноз" 
+                    Height="35" Background="#C8E6C9" Margin="0,0,0,10"
+                    Click="AddDiagnosisToPatientBtn_Click"/>
+
+                                    <!-- Список диагнозов пациента -->
+                                    <StackPanel x:Name="PatientDiagnosesPanel">
+                                        <!-- Будет заполняться динамически -->
+                                    </StackPanel>
+                                </StackPanel>
+                            </ScrollViewer>
+                        </TabItem>
+
+                        <!-- История болезни -->
+                        <TabItem Header="📋 История болезни">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <StackPanel x:Name="MedicalHistoryPanel" Margin="15">
+                                    <!-- История будет заполняться динамически -->
+                                </StackPanel>
+                            </ScrollViewer>
+                        </TabItem>
+
+                        <!-- Анализы -->
+                        <TabItem Header="🧪 Анализы">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <StackPanel x:Name="AnalysesPanel" Margin="15">
+                                    <!-- Анализы будут заполняться динамически -->
+                                </StackPanel>
+                            </ScrollViewer>
+                        </TabItem>
+
+                        <!-- Назначения -->
+                        <TabItem Header="💊 Назначения">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <StackPanel x:Name="PrescriptionsPanel" Margin="15">
+                                    <!-- Назначения будут заполняться динамически -->
+                                </StackPanel>
+                            </ScrollViewer>
+                        </TabItem>
+
+                        <!-- Процедуры -->
+                        <TabItem Header="⚕️ Процедуры">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <StackPanel x:Name="ProceduresPanel" Margin="15">
+                                    <!-- Процедуры будут заполняться динамически -->
+                                </StackPanel>
+                            </ScrollViewer>
+                        </TabItem>
+                    </TabControl>
+                </Grid>
+            </Border>
+
+            <!-- ===== ПРАВАЯ ПАНЕЛЬ: ДЕЙСТВИЯ ===== -->
+            <Border Grid.Column="2" BorderBrush="#CCCCCC" BorderThickness="1" 
+                    CornerRadius="5" Margin="5,0,0,0">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Заголовок действий -->
+                    <Border Grid.Row="0" Background="#E3F2FD" CornerRadius="5,5,0,0" 
+                            Padding="10">
+                        <TextBlock Text="Действия" FontWeight="Bold" FontSize="16"/>
+                    </Border>
+
+                    <!-- Кнопки действий -->
+                    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                        <StackPanel x:Name="ActionsPanel" Margin="10">
+
+                            <!-- Регистрация/прикрепление -->
+                            <GroupBox Header="Прикрепление" Margin="0,0,0,10">
+                                <StackPanel>
+                                    <Button x:Name="AttachToClinicBtn" Content="🏢 К клинике" 
+                                            Click="AttachToClinicBtn_Click" Height="35" Background="#F8BBD0" Margin="0,5,0,0"/>
+                                    <Button x:Name="DetachBtn" Content="🚫 Открепить" 
+                                            Click="DetachBtn_Click" Height="35" Background="#FFEBEE" Margin="0,5,0,0"/>
+                                </StackPanel>
+                            </GroupBox>
+
+                            <!-- Медицинские документы -->
+                            <GroupBox Header="Медицинские документы" Margin="0,0,0,10">
+                                <StackPanel>
+                                    <Button x:Name="AddDiagnosisBtn" Content="📝 Добавить диагноз" 
+                                            Click="AddDiagnosisBtn_Click" Height="35" Background="#C8E6C9"/>
+                                    <Button x:Name="AddPrescriptionBtn" Content="💊 Добавить назначение" 
+                                            Click="AddPrescriptionBtn_Click" Height="35" Background="#DCEDC8" Margin="0,5,0,0"/>
+                                    <Button x:Name="AddProcedureBtn" Content="⚕️ Добавить процедуру" 
+                                            Click="AddProcedureBtn_Click" Height="35" Background="#F0F4C3" Margin="0,5,0,0"/>
+                                    <Button x:Name="AddAnalysisBtn" Content="🧪 Добавить анализ" 
+                                            Click="AddAnalysisBtn_Click" Height="35" Background="#FFF9C4" Margin="0,5,0,0"/>
+                                </StackPanel>
+                            </GroupBox>
+
+                            <!-- Лечение в стационаре -->
+                            <GroupBox Header="Стационарное лечение" Margin="0,0,0,10">
+                                <StackPanel>
+                                    <Button x:Name="AdmitToHospitalBtn" Content="🏥 Госпитализировать" 
+                                            Click="AdmitToHospitalBtn_Click" Height="35" Background="#BBDEFB"/>
+                                    <Button x:Name="DischargeBtn" Content="✅ Выписать" 
+                                            Click="DischargeBtn_Click" Height="35" Background="#E3F2FD" Margin="0,5,0,0"/>
+                                    <Button x:Name="GenerateTreatmentRecordBtn" Content="📄 Создать историю болезни" 
+                                            Click="GenerateTreatmentRecordBtn_Click" Height="35" Background="#B3E5FC" Margin="0,5,0,0"/>
+                                </StackPanel>
+                            </GroupBox>
+
+                            <!-- Формы добавления -->
+                            <StackPanel x:Name="AddFormPanel" Visibility="Collapsed">
+                                <Border BorderBrush="#CCCCCC" BorderThickness="1" 
+                                        CornerRadius="5" Background="#FAFAFA" Padding="10">
+                                    <StackPanel>
+                                        <TextBlock x:Name="AddFormTitle" Text="Добавить элемент" 
+                                                   FontWeight="Bold" Margin="0,0,0,10"/>
+
+                                        <!-- Поля формы -->
+                                        <StackPanel x:Name="AddFormFields">
+                                            <!-- Заполняется динамически -->
+                                        </StackPanel>
+
+                                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+                                            <Button x:Name="CancelAddBtn" Content="Отмена" Width="80" 
+                                                    Click="CancelAddBtn_Click" Background="#E0E0E0"/>
+                                            <Button x:Name="ConfirmAddBtn" Content="Добавить" Width="80" 
+                                                    Click="ConfirmAddBtn_Click" Margin="10,0,0,0" 
+                                                    Background="#4CAF50" Foreground="White"/>
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+
+                        </StackPanel>
+                    </ScrollViewer>
+
+                    <!-- Статистика внизу -->
+                    <Border Grid.Row="2" Background="#F5F5F5" BorderBrush="#DDDDDD" 
+                            BorderThickness="0,1,0,0" Padding="10">
+                        <StackPanel>
+                            <TextBlock Text="📊 Статистика пациентов:" FontWeight="Bold" Margin="0,0,0,5"/>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Всего:"/>
+                                <TextBlock x:Name="TotalPatientsCount" Text="0" FontWeight="Bold" Margin="5,0,15,0"/>
+
+                                <TextBlock Text="В больнице:"/>
+                                <TextBlock x:Name="HospitalizedCount" Text="0" FontWeight="Bold" Margin="5,0,15,0"/>
+
+                                <TextBlock Text="В клиниках:"/>
+                                <TextBlock x:Name="ClinicPatientsCount" Text="0" FontWeight="Bold" Margin="5,0,0,0"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Border>
+        </Grid>
+
+        <!-- Нижняя панель - статус -->
+        <Border Grid.Row="2" Background="#F5F5F5" BorderBrush="#DDDDDD" 
+                BorderThickness="0,1,0,0" Height="30">
+            <TextBlock x:Name="StatusText" Text="Система готова" 
+                       VerticalAlignment="Center" Margin="10,0"/>
+        </Border>
+    </Grid>
+</Window>

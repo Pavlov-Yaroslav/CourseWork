@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\ConsoleCourseWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF46DADC-EC3F-4836-826C-0E4C0F91A261}|ConsoleCourceWork.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\onedrive\\desktop\\\u0436\u0438\u0437\u043D\u044C\\\u0440\u0435\u0437\u044E\u043C\u0435\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\consolecoursework\\services\\treatmentrecordgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF46DADC-EC3F-4836-826C-0E4C0F91A261}|ConsoleCourceWork.csproj|solutionrelative:services\\treatmentrecordgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF46DADC-EC3F-4836-826C-0E4C0F91A261}|ConsoleCourceWork.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\ConsoleCourseWork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF46DADC-EC3F-4836-826C-0E4C0F91A261}|ConsoleCourceWork.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\ConsoleCourseWork\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\ConsoleCourseWork\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAgwKEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T13:06:55.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TreatmentRecordGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\ConsoleCourseWork\\Services\\TreatmentRecordGenerator.cs",
+              "RelativeDocumentMoniker": "Services\\TreatmentRecordGenerator.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\ConsoleCourseWork\\Services\\TreatmentRecordGenerator.cs",
+              "RelativeToolTip": "Services\\TreatmentRecordGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T13:06:55.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 58,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{588470cc-84f8-4a57-9ac4-86bca0625ff4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

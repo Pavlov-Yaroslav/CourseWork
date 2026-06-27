@@ -1,0 +1,310 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="WPFCourseWorkAgain.PlacementOverviewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Обзор размещения - Медицинская система"
+        Height="800" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+
+	<Window.Resources>
+		<!-- Стиль для карточек -->
+		<Style x:Key="CardStyle" TargetType="Border">
+			<Setter Property="BorderBrush" Value="#CCCCCC"/>
+			<Setter Property="BorderThickness" Value="1"/>
+			<Setter Property="CornerRadius" Value="8"/>
+			<Setter Property="Margin" Value="0,0,0,15"/>
+			<Setter Property="Padding" Value="15"/>
+			<Setter Property="Background" Value="White"/>
+			<Setter Property="Effect">
+				<Setter.Value>
+					<DropShadowEffect BlurRadius="10" Opacity="0.2" ShadowDepth="2"/>
+				</Setter.Value>
+			</Setter>
+		</Style>
+
+		<!-- Стиль для информационных панелей -->
+		<Style x:Key="InfoPanelStyle" TargetType="Border">
+			<Setter Property="Margin" Value="0,10,0,0"/>
+			<Setter Property="Padding" Value="12"/>
+			<Setter Property="CornerRadius" Value="5"/>
+			<Setter Property="BorderThickness" Value="1"/>
+		</Style>
+
+		<!-- Стили для разных типов панелей -->
+		<Style x:Key="HospitalPanelStyle" TargetType="Border" BasedOn="{StaticResource InfoPanelStyle}">
+			<Setter Property="Background" Value="#F0F8FF"/>
+			<Setter Property="BorderBrush" Value="#E3F2FD"/>
+		</Style>
+
+		<Style x:Key="PatientPanelStyle" TargetType="Border" BasedOn="{StaticResource InfoPanelStyle}">
+			<Setter Property="Background" Value="#F1F8E9"/>
+			<Setter Property="BorderBrush" Value="#E8F5E9"/>
+		</Style>
+
+		<Style x:Key="StaffPanelStyle" TargetType="Border" BasedOn="{StaticResource InfoPanelStyle}">
+			<Setter Property="Background" Value="#FFF8E1"/>
+			<Setter Property="BorderBrush" Value="#FFF3E0"/>
+		</Style>
+
+		<Style x:Key="ClinicPanelStyle" TargetType="Border" BasedOn="{StaticResource InfoPanelStyle}">
+			<Setter Property="Background" Value="#FCE4EC"/>
+			<Setter Property="BorderBrush" Value="#FCE4EC"/>
+		</Style>
+
+		<Style x:Key="LabPanelStyle" TargetType="Border" BasedOn="{StaticResource InfoPanelStyle}">
+			<Setter Property="Background" Value="#FAF5FF"/>
+			<Setter Property="BorderBrush" Value="#F3E5F5"/>
+		</Style>
+
+		<!-- Стиль для заголовков -->
+		<Style x:Key="HeaderStyle" TargetType="TextBlock">
+			<Setter Property="FontWeight" Value="Bold"/>
+			<Setter Property="FontSize" Value="16"/>
+			<Setter Property="Margin" Value="0,0,0,10"/>
+			<Setter Property="Foreground" Value="#2C3E50"/>
+		</Style>
+
+		<!-- Стиль для подзаголовков -->
+		<Style x:Key="SubHeaderStyle" TargetType="TextBlock">
+			<Setter Property="FontWeight" Value="SemiBold"/>
+			<Setter Property="FontSize" Value="14"/>
+			<Setter Property="Margin" Value="0,0,0,5"/>
+			<Setter Property="Foreground" Value="#34495E"/>
+		</Style>
+	</Window.Resources>
+
+	<Grid>
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="Auto"/>
+		</Grid.RowDefinitions>
+
+		<!-- Заголовок -->
+		<Border Grid.Row="0" Background="#3498DB" Padding="20">
+			<StackPanel>
+				<TextBlock Text="📋 ОБЗОР РАЗМЕЩЕНИЯ"
+                           FontSize="22" FontWeight="Bold" Foreground="White"
+                           HorizontalAlignment="Center"/>
+				<TextBlock Text="Пациенты, персонал и их расположение в медицинских учреждениях"
+                           FontSize="14" Foreground="White"
+                           HorizontalAlignment="Center" Margin="0,5,0,0"/>
+			</StackPanel>
+		</Border>
+
+		<!-- Основной контент -->
+		<Grid Grid.Row="1" Margin="10">
+			<Grid.ColumnDefinitions>
+				<ColumnDefinition Width="200"/>
+				<ColumnDefinition Width="*"/>
+				<ColumnDefinition Width="300"/>
+			</Grid.ColumnDefinitions>
+
+			<!-- Левая панель: Быстрая статистика -->
+			<Border Grid.Column="0" BorderBrush="#DDDDDD" BorderThickness="1"
+                    CornerRadius="8" Background="White" Margin="0,0,10,0"
+                    Padding="15">
+				<StackPanel>
+					<TextBlock Text="📊 Статистика" Style="{StaticResource SubHeaderStyle}"
+                               Foreground="#2C3E50"/>
+
+					<!-- Больницы -->
+					<Border Style="{StaticResource HospitalPanelStyle}" Margin="0,5,0,5">
+						<StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBlock Text="🏥" FontSize="16" Margin="0,0,5,0"/>
+								<TextBlock Text="Больниц:" FontWeight="SemiBold"/>
+								<TextBlock x:Name="HospitalCount" Text="0" FontWeight="Bold"
+                                          Margin="5,0,0,0" Foreground="#2196F3"/>
+							</StackPanel>
+							<TextBlock x:Name="HospitalBedsCount" Text="Койки: 0" FontSize="12"
+                                      Margin="5,3,0,0" Foreground="#666"/>
+						</StackPanel>
+					</Border>
+
+					<!-- Пациенты -->
+					<Border Style="{StaticResource PatientPanelStyle}" Margin="0,5,0,5">
+						<StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBlock Text="👤" FontSize="16" Margin="0,0,5,0"/>
+								<TextBlock Text="Пациентов:" FontWeight="SemiBold"/>
+								<TextBlock x:Name="PatientCount" Text="0" FontWeight="Bold"
+                                          Margin="5,0,0,0" Foreground="#4CAF50"/>
+							</StackPanel>
+							<StackPanel Orientation="Horizontal" Margin="5,3,0,0">
+								<TextBlock Text="В больницах:" FontSize="11" Foreground="#666"/>
+								<TextBlock x:Name="HospitalizedCount" Text="0" FontSize="11"
+                                          FontWeight="Bold" Margin="3,0,10,0" Foreground="#4CAF50"/>
+								<TextBlock Text="В клиниках:" FontSize="11" Foreground="#666"/>
+								<TextBlock x:Name="ClinicPatientsCount" Text="0" FontSize="11"
+                                          FontWeight="Bold" Margin="3,0,0,0" Foreground="#8BC34A"/>
+							</StackPanel>
+						</StackPanel>
+					</Border>
+
+					<!-- Персонал -->
+					<Border Style="{StaticResource StaffPanelStyle}" Margin="0,5,0,5">
+						<StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBlock Text="👨‍⚕️" FontSize="16" Margin="0,0,5,0"/>
+								<TextBlock Text="Персонала:" FontWeight="SemiBold"/>
+								<TextBlock x:Name="StaffCount" Text="0" FontWeight="Bold"
+                                          Margin="5,0,0,0" Foreground="#FF9800"/>
+							</StackPanel>
+							<TextBlock x:Name="ActiveStaffCount" Text="Активных: 0" FontSize="12"
+                                      Margin="5,3,0,0" Foreground="#666"/>
+						</StackPanel>
+					</Border>
+
+					<!-- Клиники -->
+					<Border Style="{StaticResource ClinicPanelStyle}" Margin="0,5,0,5">
+						<StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBlock Text="🏢" FontSize="16" Margin="0,0,5,0"/>
+								<TextBlock Text="Клиник:" FontWeight="SemiBold"/>
+								<TextBlock x:Name="ClinicCount" Text="0" FontWeight="Bold"
+                                          Margin="5,0,0,0" Foreground="#E91E63"/>
+							</StackPanel>
+						</StackPanel>
+					</Border>
+
+					<!-- Кнопки действий -->
+					<StackPanel Margin="0,15,0,0">
+						<Button x:Name="RefreshBtn" Content="🔄 Обновить"
+                                Click="RefreshBtn_Click" Height="35" Background="#E3F2FD"
+                                BorderBrush="#BBDEFB" BorderThickness="1"/>
+					</StackPanel>
+				</StackPanel>
+			</Border>
+
+			<!-- Центральная панель: Вкладки с учреждениями -->
+			<TabControl x:Name="MainTabControl" Grid.Column="1" Background="Transparent"
+                       BorderThickness="0" BorderBrush="Transparent">
+				<!-- Вкладка стили -->
+				<TabControl.Resources>
+					<Style TargetType="TabItem">
+						<Setter Property="Template">
+							<Setter.Value>
+								<ControlTemplate TargetType="TabItem">
+									<Border Name="Border" BorderThickness="1,1,1,0"
+                                            BorderBrush="#CCCCCC" CornerRadius="5,5,0,0"
+                                            Margin="2,0" Padding="10,5">
+										<ContentPresenter x:Name="ContentSite"
+                                            VerticalAlignment="Center"
+                                            HorizontalAlignment="Center"
+                                            ContentSource="Header"/>
+									</Border>
+									<ControlTemplate.Triggers>
+										<Trigger Property="IsSelected" Value="True">
+											<Setter TargetName="Border" Property="Background" Value="White"/>
+											<Setter TargetName="Border" Property="BorderBrush" Value="#CCCCCC"/>
+										</Trigger>
+										<Trigger Property="IsSelected" Value="False">
+											<Setter TargetName="Border" Property="Background" Value="#F5F5F5"/>
+										</Trigger>
+									</ControlTemplate.Triggers>
+								</ControlTemplate>
+							</Setter.Value>
+						</Setter>
+					</Style>
+				</TabControl.Resources>
+
+				<!-- Вкладки будут добавляться динамически в коде -->
+			</TabControl>
+
+			<!-- Правая панель: Быстрые действия -->
+			<Border Grid.Column="2" BorderBrush="#DDDDDD" BorderThickness="1"
+                    CornerRadius="8" Background="White" Margin="10,0,0,0"
+                    Padding="15">
+				<StackPanel>
+					<TextBlock Text="⚡ Быстрые действия" Style="{StaticResource SubHeaderStyle}"
+                               Foreground="#2C3E50" Margin="0,0,0,10"/>
+
+					<StackPanel>
+						<!-- Быстрая госпитализация -->
+						<Border Style="{StaticResource PatientPanelStyle}" Margin="0,0,0,10">
+							<StackPanel>
+								<TextBlock Text="🏥 Быстрая госпитализация"
+                                          FontWeight="SemiBold" Margin="0,0,0,5"/>
+								<ComboBox x:Name="QuickPatientCombo" Height="25" Margin="0,0,0,5"
+                                         DisplayMemberPath="FullName"/>
+								<ComboBox x:Name="QuickHospitalCombo" Height="25" Margin="0,0,0,5"
+                                         DisplayMemberPath="Name"/>
+								<Button x:Name="QuickAdmitBtn" Content="📝 Госпитализировать"
+                                       Height="30" Background="#C8E6C9" Margin="0,5,0,0"
+                                       Click="QuickAdmitBtn_Click"/>
+							</StackPanel>
+						</Border>
+
+						<!-- Быстрое прикрепление к клинике -->
+						<Border Style="{StaticResource HospitalPanelStyle}" Margin="0,0,0,10">
+							<StackPanel>
+								<TextBlock Text="🏢 Прикрепить к клинике"
+                                          FontWeight="SemiBold" Margin="0,0,0,5"/>
+								<ComboBox x:Name="QuickPatientClinicCombo" Height="25" Margin="0,0,0,5"
+                                         DisplayMemberPath="FullName"/>
+								<ComboBox x:Name="QuickClinicCombo" Height="25" Margin="0,0,0,5"
+                                         DisplayMemberPath="Name"/>
+								<Button x:Name="QuickAttachBtn" Content="➕ Прикрепить"
+                                       Height="30" Background="#BBDEFB" Margin="0,5,0,0"
+                                       Click="QuickAttachBtn_Click"/>
+							</StackPanel>
+						</Border>
+
+						<!-- Назначение персонала -->
+						<Border Style="{StaticResource StaffPanelStyle}" Margin="0,0,0,10">
+							<StackPanel>
+								<TextBlock Text="👨‍⚕️ Назначить персонал"
+                                          FontWeight="SemiBold" Margin="0,0,0,5"/>
+								<ComboBox x:Name="QuickStaffCombo" Height="25" Margin="0,0,0,5"
+                                         DisplayMemberPath="FullName"/>
+								<ComboBox x:Name="QuickDepartmentCombo" Height="25" Margin="0,0,0,5"
+                                         DisplayMemberPath="Name"/>
+								<Button x:Name="QuickAssignBtn" Content="📝 Назначить"
+                                       Height="30" Background="#FFECB3" Margin="0,5,0,0"
+                                       Click="QuickAssignBtn_Click"/>
+							</StackPanel>
+						</Border>
+
+						<!-- Поиск -->
+						<Border Style="{StaticResource LabPanelStyle}" Margin="0,10,0,0">
+							<StackPanel>
+								<TextBlock Text="🔍 Поиск" FontWeight="SemiBold" Margin="0,0,0,5"/>
+								<TextBox x:Name="SearchTextBox" Height="25" Margin="0,0,0,5"
+                                        Text="Поиск пациента или сотрудника..."
+                                        GotFocus="SearchTextBox_GotFocus"
+                                        LostFocus="SearchTextBox_LostFocus"/>
+								<Button x:Name="SearchBtn" Content="Найти"
+                                       Height="30" Background="#E1BEE7"
+                                       Click="SearchBtn_Click"/>
+							</StackPanel>
+						</Border>
+					</StackPanel>
+				</StackPanel>
+			</Border>
+		</Grid>
+
+		<!-- Нижняя панель - статус -->
+		<Border Grid.Row="2" Background="#F5F5F5" BorderBrush="#DDDDDD"
+                BorderThickness="0,1,0,0" Height="35">
+			<Grid>
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition Width="*"/>
+					<ColumnDefinition Width="Auto"/>
+				</Grid.ColumnDefinitions>
+
+				<TextBlock x:Name="StatusText" Text="Загрузка данных..."
+                          VerticalAlignment="Center" Margin="10,0"
+                          Foreground="#666666"/>
+
+				<StackPanel Grid.Column="1" Orientation="Horizontal" Margin="0,0,10,0">
+					<TextBlock Text="Обновлено:" VerticalAlignment="Center"
+                              Foreground="#999" Margin="0,0,5,0"/>
+					<TextBlock x:Name="LastUpdateTime" Text="--:--" VerticalAlignment="Center"
+                              FontWeight="Bold" Foreground="#666"/>
+				</StackPanel>
+			</Grid>
+		</Border>
+	</Grid>
+</Window>

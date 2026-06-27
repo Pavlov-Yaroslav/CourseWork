@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EF46DADC-EC3F-4836-826C-0E4C0F91A261}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ConsoleCourceWork</RootNamespace>
+    <AssemblyName>ConsoleCourceWork</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Enum\AcademicDegree.cs" />
+    <Compile Include="Enum\AcademicTitle.cs" />
+    <Compile Include="Enum\HazardType.cs" />
+    <Compile Include="Enum\LabProfileType.cs" />
+    <Compile Include="Enum\MedicalSpecialization.cs" />
+    <Compile Include="Enum\SpecializationDep.cs" />
+    <Compile Include="Enum\SupportSpecialization.cs" />
+    <Compile Include="Interfaces\IAnalysis.cs" />
+    <Compile Include="Interfaces\IBuilding.cs" />
+    <Compile Include="Interfaces\IClinic.cs" />
+    <Compile Include="Interfaces\IContract.cs" />
+    <Compile Include="Interfaces\IDepartment.cs" />
+    <Compile Include="Interfaces\IDiagnosis.cs" />
+    <Compile Include="Interfaces\IHazardWorkStaff.cs" />
+    <Compile Include="Interfaces\IHospital.cs" />
+    <Compile Include="Interfaces\ILaboratory.cs" />
+    <Compile Include="Interfaces\IMedicalStaff.cs" />
+    <Compile Include="Interfaces\IMedInstitutClient.cs" />
+    <Compile Include="Interfaces\IMedInstitution.cs" />
+    <Compile Include="Interfaces\IOperatingStaff.cs" />
+    <Compile Include="Interfaces\IPatient.cs" />
+    <Compile Include="Interfaces\IPatientPlacement.cs" />
+    <Compile Include="Interfaces\IPrescription.cs" />
+    <Compile Include="Interfaces\IProcedure.cs" />
+    <Compile Include="Interfaces\IStaff.cs" />
+    <Compile Include="Interfaces\IStaffPlacement.cs" />
+    <Compile Include="Interfaces\ISupportStaff.cs" />
+    <Compile Include="Interfaces\ITreatmentRecord.cs" />
+    <Compile Include="Interfaces\IWard.cs" />
+    <Compile Include="Models\Analysis.cs" />
+    <Compile Include="Models\Building.cs" />
+    <Compile Include="Models\Cardiologist.cs" />
+    <Compile Include="Models\Clinic.cs" />
+    <Compile Include="Models\Contract.cs" />
+    <Compile Include="Models\Department.cs" />
+    <Compile Include="Models\Diagnosis.cs" />
+    <Compile Include="Models\Hospital.cs" />
+    <Compile Include="Models\IdGenerator.cs" />
+    <Compile Include="Models\Laboratory.cs" />
+    <Compile Include="Models\LaboratoryAssistant.cs" />
+    <Compile Include="Models\Nurse.cs" />
+    <Compile Include="Models\Patient.cs" />
+    <Compile Include="Models\PatientPlacement.cs" />
+    <Compile Include="Models\Prescription.cs" />
+    <Compile Include="Models\Procedure.cs" />
+    <Compile Include="Models\Radiologist.cs" />
+    <Compile Include="Models\StaffPlacement.cs" />
+    <Compile Include="Models\Surgeon.cs" />
+    <Compile Include="Models\Therapist.cs" />
+    <Compile Include="Models\TreatmentRecord.cs" />
+    <Compile Include="Models\Ward.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Services\ClinicAttachmentService.cs" />
+    <Compile Include="Services\ContractManager.cs" />
+    <Compile Include="Services\PatientAttachmentManager.cs" />
+    <Compile Include="Services\PatientManagementService.cs" />
+    <Compile Include="Services\StaffManagementService.cs" />
+    <Compile Include="Services\TreatmentRecordGenerator.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,756 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\staffmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:staffmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\staffmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:staffmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\placementoverviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:placementoverviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\placementoverviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:placementoverviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\patientmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:patientmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\patientmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:patientmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\hospitalstructurewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:hospitalstructurewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\hospitalstructurewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:hospitalstructurewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\services\\xmldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:services\\xmldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\iward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\itreatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\itreatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\isupportstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\isupportstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\istaffplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\istaffplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\iprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\iprescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iprescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ipatientplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ipatientplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ioperatingstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ioperatingstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\imedinstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\imedinstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\imedinstitutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\imedinstitutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\imedicalstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\imedicalstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ilaboratory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ilaboratory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ihospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ihospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ihazardworkstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ihazardworkstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\idiagnosis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\idiagnosis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\icontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\icontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\iclinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iclinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ibuilding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ibuilding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\interfaces\\ianalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ianalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\enums\\supportspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\supportspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\enums\\specializationdep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\specializationdep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\enums\\medicalspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\medicalspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\enums\\labprofiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\labprofiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\enums\\hazardtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\hazardtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\enums\\academictitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\academictitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\enums\\academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\models\\ward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:models\\ward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\wpfcourseworkagain\\models\\treatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:models\\treatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-08T19:22:42.284Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T19:22:41.769Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "XmlDataService.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Services\\XmlDataService.cs",
+              "RelativeDocumentMoniker": "Services\\XmlDataService.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Services\\XmlDataService.cs",
+              "RelativeToolTip": "Services\\XmlDataService.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAuwCcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T19:34:52.304Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatientManagementWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PatientManagementWindow.xaml",
+              "RelativeDocumentMoniker": "PatientManagementWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PatientManagementWindow.xaml",
+              "RelativeToolTip": "PatientManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T00:07:03.545Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlacementOverviewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml",
+              "RelativeDocumentMoniker": "PlacementOverviewWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml",
+              "RelativeToolTip": "PlacementOverviewWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T02:30:50.521Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StaffManagementWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\StaffManagementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "StaffManagementWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\StaffManagementWindow.xaml.cs",
+              "RelativeToolTip": "StaffManagementWindow.xaml.cs",
+              "ViewState": "AgIAAAYHAAAAAAAAAAAAwBgHAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T03:10:40.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StaffManagementWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\StaffManagementWindow.xaml",
+              "RelativeDocumentMoniker": "StaffManagementWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\StaffManagementWindow.xaml",
+              "RelativeToolTip": "StaffManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T04:05:54.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlacementOverviewWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PlacementOverviewWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml.cs",
+              "RelativeToolTip": "PlacementOverviewWindow.xaml.cs",
+              "ViewState": "AgIAAI8FAAAAAAAAAAAcwLoFAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:05:50.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientManagementWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PatientManagementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PatientManagementWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\PatientManagementWindow.xaml.cs",
+              "RelativeToolTip": "PatientManagementWindow.xaml.cs",
+              "ViewState": "AgIAANIIAAAAAAAAAAAuwP8IAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T03:16:46.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HospitalStructureWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HospitalStructureWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml.cs",
+              "RelativeToolTip": "HospitalStructureWindow.xaml.cs",
+              "ViewState": "AgIAANwDAAAAAAAAAAAmwAgEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:05:23.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HospitalStructureWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml",
+              "RelativeDocumentMoniker": "HospitalStructureWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml",
+              "RelativeToolTip": "HospitalStructureWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-09T04:05:17.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IWard.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IWard.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IWard.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IWard.cs",
+              "RelativeToolTip": "Interfaces\\IWard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:25.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ITreatmentRecord.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\ITreatmentRecord.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITreatmentRecord.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\ITreatmentRecord.cs",
+              "RelativeToolTip": "Interfaces\\ITreatmentRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:21.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ISupportStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\ISupportStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ISupportStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\ISupportStaff.cs",
+              "RelativeToolTip": "Interfaces\\ISupportStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:18.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IStaffPlacement.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IStaffPlacement.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IStaffPlacement.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IStaffPlacement.cs",
+              "RelativeToolTip": "Interfaces\\IStaffPlacement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:15.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IStaff.cs",
+              "RelativeToolTip": "Interfaces\\IStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:11.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProcedure.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IProcedure.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IProcedure.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IProcedure.cs",
+              "RelativeToolTip": "Interfaces\\IProcedure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:09.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IPrescription.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IPrescription.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPrescription.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IPrescription.cs",
+              "RelativeToolTip": "Interfaces\\IPrescription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:06.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPatientPlacement.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IPatientPlacement.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPatientPlacement.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IPatientPlacement.cs",
+              "RelativeToolTip": "Interfaces\\IPatientPlacement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:04:02.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IPatient.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IPatient.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPatient.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IPatient.cs",
+              "RelativeToolTip": "Interfaces\\IPatient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:59.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IOperatingStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IOperatingStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IOperatingStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IOperatingStaff.cs",
+              "RelativeToolTip": "Interfaces\\IOperatingStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:56.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IMedInstitution.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IMedInstitution.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMedInstitution.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IMedInstitution.cs",
+              "RelativeToolTip": "Interfaces\\IMedInstitution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:53.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IMedInstitutClient.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IMedInstitutClient.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMedInstitutClient.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IMedInstitutClient.cs",
+              "RelativeToolTip": "Interfaces\\IMedInstitutClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:50.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IMedicalStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IMedicalStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMedicalStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IMedicalStaff.cs",
+              "RelativeToolTip": "Interfaces\\IMedicalStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:46.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ILaboratory.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\ILaboratory.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ILaboratory.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\ILaboratory.cs",
+              "RelativeToolTip": "Interfaces\\ILaboratory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:41.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IHospital.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IHospital.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHospital.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IHospital.cs",
+              "RelativeToolTip": "Interfaces\\IHospital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:31.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IHazardWorkStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IHazardWorkStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHazardWorkStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IHazardWorkStaff.cs",
+              "RelativeToolTip": "Interfaces\\IHazardWorkStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:25.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IDiagnosis.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IDiagnosis.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IDiagnosis.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IDiagnosis.cs",
+              "RelativeToolTip": "Interfaces\\IDiagnosis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:25.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IDepartment.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IDepartment.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IDepartment.cs",
+              "RelativeToolTip": "Interfaces\\IDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:22.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IContract.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IContract.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IContract.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IContract.cs",
+              "RelativeToolTip": "Interfaces\\IContract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:18.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IClinic.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IClinic.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IClinic.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IClinic.cs",
+              "RelativeToolTip": "Interfaces\\IClinic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:09.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IBuilding.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IBuilding.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IBuilding.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IBuilding.cs",
+              "RelativeToolTip": "Interfaces\\IBuilding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:06.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IAnalysis.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IAnalysis.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IAnalysis.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Interfaces\\IAnalysis.cs",
+              "RelativeToolTip": "Interfaces\\IAnalysis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:03:02.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SupportSpecialization.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\SupportSpecialization.cs",
+              "RelativeDocumentMoniker": "Enums\\SupportSpecialization.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\SupportSpecialization.cs",
+              "RelativeToolTip": "Enums\\SupportSpecialization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:49.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SpecializationDep.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\SpecializationDep.cs",
+              "RelativeDocumentMoniker": "Enums\\SpecializationDep.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\SpecializationDep.cs",
+              "RelativeToolTip": "Enums\\SpecializationDep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:46.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MedicalSpecialization.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\MedicalSpecialization.cs",
+              "RelativeDocumentMoniker": "Enums\\MedicalSpecialization.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\MedicalSpecialization.cs",
+              "RelativeToolTip": "Enums\\MedicalSpecialization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:43.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LabProfileType.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\LabProfileType.cs",
+              "RelativeDocumentMoniker": "Enums\\LabProfileType.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\LabProfileType.cs",
+              "RelativeToolTip": "Enums\\LabProfileType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:40.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HazardType.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\HazardType.cs",
+              "RelativeDocumentMoniker": "Enums\\HazardType.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\HazardType.cs",
+              "RelativeToolTip": "Enums\\HazardType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:37.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AcademicTitle.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\AcademicTitle.cs",
+              "RelativeDocumentMoniker": "Enums\\AcademicTitle.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\AcademicTitle.cs",
+              "RelativeToolTip": "Enums\\AcademicTitle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:33.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AcademicDegree.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\AcademicDegree.cs",
+              "RelativeDocumentMoniker": "Enums\\AcademicDegree.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Enums\\AcademicDegree.cs",
+              "RelativeToolTip": "Enums\\AcademicDegree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:30.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Ward.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Models\\Ward.cs",
+              "RelativeDocumentMoniker": "Models\\Ward.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Models\\Ward.cs",
+              "RelativeToolTip": "Models\\Ward.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA7wDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:23.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TreatmentRecord.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Models\\TreatmentRecord.cs",
+              "RelativeDocumentMoniker": "Models\\TreatmentRecord.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\source\\repos\\WPFCourseWorkAgain\\Models\\TreatmentRecord.cs",
+              "RelativeToolTip": "Models\\TreatmentRecord.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:02:18.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 58,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

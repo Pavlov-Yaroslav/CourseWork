@@ -1,0 +1,750 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|c:\\users\\\u044F\u0440\u043E\u0441\u043B\u0430\u0432\\onedrive\\desktop\\\u0436\u0438\u0437\u043D\u044C\\\u0440\u0435\u0437\u044E\u043C\u0435\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\wpfcourseworkagain\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\staffmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:staffmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\staffmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:staffmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\placementoverviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:placementoverviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\placementoverviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:placementoverviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\patientmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:patientmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\patientmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:patientmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\hospitalstructurewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:hospitalstructurewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\hospitalstructurewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:hospitalstructurewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\services\\xmldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:services\\xmldataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\iward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\itreatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\itreatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\isupportstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\isupportstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\istaffplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\istaffplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\iprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\iprescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iprescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ipatientplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ipatientplacement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ipatient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ioperatingstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ioperatingstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\imedinstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\imedinstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\imedinstitutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\imedinstitutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\imedicalstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\imedicalstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ilaboratory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ilaboratory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ihospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ihospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ihazardworkstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ihazardworkstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\idiagnosis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\idiagnosis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\icontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\icontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\iclinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\iclinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ibuilding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ibuilding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\interfaces\\ianalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:interfaces\\ianalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\enums\\supportspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\supportspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\enums\\specializationdep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\specializationdep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\enums\\medicalspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\medicalspecialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\enums\\labprofiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\labprofiletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\enums\\hazardtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\hazardtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\enums\\academictitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\academictitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\enums\\academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:enums\\academicdegree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\models\\ward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:models\\ward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\models\\treatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2C54015-1278-48F3-9CA9-684D2CD694F7}|WPFCourseWorkAgain.csproj|solutionrelative:models\\treatmentrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Models\\Department.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Models\\Department.cs",
+              "RelativeToolTip": "Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T07:36:36.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:59:28.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwFIAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADrSURBVDhPY2BAAq3bbv/fcen5f2QxQoAJmWMux8sQu/Q2w7aLz4g2hJEhZx\u002BGYk1RTobN0aIM5eXlcDEODg6GoqIiBmNjY0YUxchg95Xn/0XLD/3fdvHZ//fv3/9/\u002BvQpHAcHB/\u002BPjIz8f\u002BbMGRQLUbxw6tEXhsXRqgyWcpwM3759Q5ZiYGBgYPj16xdDb28vA7IhKAaEKP9jMJflwKoZBn79\u002BsXQ398P56P4JzY29n9HRweyEFaQl5fHsHbtWkYGdBfgsxkXQDGAHDBqABUMQEkH6enp/9\u002B8eYMshBWIiIgwzJw5E3eeIAUAAKamW96sEXv7AAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "XmlDataService.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Services\\XmlDataService.cs",
+              "RelativeDocumentMoniker": "Services\\XmlDataService.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Services\\XmlDataService.cs",
+              "RelativeToolTip": "Services\\XmlDataService.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAuwCcBAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PatientManagementWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PatientManagementWindow.xaml",
+              "RelativeDocumentMoniker": "PatientManagementWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PatientManagementWindow.xaml",
+              "RelativeToolTip": "PatientManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:59:28.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlacementOverviewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml",
+              "RelativeDocumentMoniker": "PlacementOverviewWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml",
+              "RelativeToolTip": "PlacementOverviewWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:59:28.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StaffManagementWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\StaffManagementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "StaffManagementWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\StaffManagementWindow.xaml.cs",
+              "RelativeToolTip": "StaffManagementWindow.xaml.cs",
+              "ViewState": "AgIAAOgGAAAAAAAAAAAAABUHAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:59:28.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StaffManagementWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\StaffManagementWindow.xaml",
+              "RelativeDocumentMoniker": "StaffManagementWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\StaffManagementWindow.xaml",
+              "RelativeToolTip": "StaffManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:59:28.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlacementOverviewWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PlacementOverviewWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PlacementOverviewWindow.xaml.cs",
+              "RelativeToolTip": "PlacementOverviewWindow.xaml.cs",
+              "ViewState": "AgIAAI8FAAAAAAAAAAAcwLoFAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADrSURBVDhPY2BAAq3bbv/fcen5f2QxQoAJmWMux8sQu/Q2w7aLz4g2hJEhZx\u002BGYk1RTobN0aIM5eXlcDEODg6GoqIiBmNjY0YUxchg95Xn/0XLD/3fdvHZ//fv3/9/\u002BvQpHAcHB/\u002BPjIz8f\u002BbMGRQLUbxw6tEXhsXRqgyWcpwM3759Q5ZiYGBgYPj16xdDb28vA7IhKAaEKP9jMJflwKoZBn79\u002BsXQ398P56P4JzY29n9HRweyEFaQl5fHsHbtWkYGdBfgsxkXQDGAHDBqABUMQEkH6enp/9\u002B8eYMshBWIiIgwzJw5E3eeIAUAAKamW96sEXv7AAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatientManagementWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PatientManagementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PatientManagementWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\PatientManagementWindow.xaml.cs",
+              "RelativeToolTip": "PatientManagementWindow.xaml.cs",
+              "ViewState": "AgIAANIIAAAAAAAAAAAuwP8IAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADrSURBVDhPY2BAAq3bbv/fcen5f2QxQoAJmWMux8sQu/Q2w7aLz4g2hJEhZx\u002BGYk1RTobN0aIM5eXlcDEODg6GoqIiBmNjY0YUxchg95Xn/0XLD/3fdvHZ//fv3/9/\u002BvQpHAcHB/\u002BPjIz8f\u002BbMGRQLUbxw6tEXhsXRqgyWcpwM3759Q5ZiYGBgYPj16xdDb28vA7IhKAaEKP9jMJflwKoZBn79\u002BsXQ398P56P4JzY29n9HRweyEFaQl5fHsHbtWkYGdBfgsxkXQDGAHDBqABUMQEkH6enp/9\u002B8eYMshBWIiIgwzJw5E3eeIAUAAKamW96sEXv7AAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HospitalStructureWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HospitalStructureWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml.cs",
+              "RelativeToolTip": "HospitalStructureWindow.xaml.cs",
+              "ViewState": "AgIAANwDAAAAAAAAAAAmwAgEAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADrSURBVDhPY2BAAq3bbv/fcen5f2QxQoAJmWMux8sQu/Q2w7aLz4g2hJEhZx\u002BGYk1RTobN0aIM5eXlcDEODg6GoqIiBmNjY0YUxchg95Xn/0XLD/3fdvHZ//fv3/9/\u002BvQpHAcHB/\u002BPjIz8f\u002BbMGRQLUbxw6tEXhsXRqgyWcpwM3759Q5ZiYGBgYPj16xdDb28vA7IhKAaEKP9jMJflwKoZBn79\u002BsXQ398P56P4JzY29n9HRweyEFaQl5fHsHbtWkYGdBfgsxkXQDGAHDBqABUMQEkH6enp/9\u002B8eYMshBWIiIgwzJw5E3eeIAUAAKamW96sEXv7AAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HospitalStructureWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml",
+              "RelativeDocumentMoniker": "HospitalStructureWindow.xaml",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\HospitalStructureWindow.xaml",
+              "RelativeToolTip": "HospitalStructureWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IWard.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IWard.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IWard.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IWard.cs",
+              "RelativeToolTip": "Interfaces\\IWard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITreatmentRecord.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\ITreatmentRecord.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ITreatmentRecord.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\ITreatmentRecord.cs",
+              "RelativeToolTip": "Interfaces\\ITreatmentRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ISupportStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\ISupportStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ISupportStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\ISupportStaff.cs",
+              "RelativeToolTip": "Interfaces\\ISupportStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IStaffPlacement.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IStaffPlacement.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IStaffPlacement.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IStaffPlacement.cs",
+              "RelativeToolTip": "Interfaces\\IStaffPlacement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IStaff.cs",
+              "RelativeToolTip": "Interfaces\\IStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IProcedure.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IProcedure.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IProcedure.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IProcedure.cs",
+              "RelativeToolTip": "Interfaces\\IProcedure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPrescription.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IPrescription.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPrescription.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IPrescription.cs",
+              "RelativeToolTip": "Interfaces\\IPrescription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IPatientPlacement.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IPatientPlacement.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPatientPlacement.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IPatientPlacement.cs",
+              "RelativeToolTip": "Interfaces\\IPatientPlacement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPatient.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IPatient.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPatient.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IPatient.cs",
+              "RelativeToolTip": "Interfaces\\IPatient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IOperatingStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IOperatingStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IOperatingStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IOperatingStaff.cs",
+              "RelativeToolTip": "Interfaces\\IOperatingStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IMedInstitution.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IMedInstitution.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMedInstitution.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IMedInstitution.cs",
+              "RelativeToolTip": "Interfaces\\IMedInstitution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IMedInstitutClient.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IMedInstitutClient.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMedInstitutClient.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IMedInstitutClient.cs",
+              "RelativeToolTip": "Interfaces\\IMedInstitutClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IMedicalStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IMedicalStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMedicalStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IMedicalStaff.cs",
+              "RelativeToolTip": "Interfaces\\IMedicalStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ILaboratory.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\ILaboratory.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ILaboratory.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\ILaboratory.cs",
+              "RelativeToolTip": "Interfaces\\ILaboratory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IHospital.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IHospital.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHospital.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IHospital.cs",
+              "RelativeToolTip": "Interfaces\\IHospital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IHazardWorkStaff.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IHazardWorkStaff.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHazardWorkStaff.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IHazardWorkStaff.cs",
+              "RelativeToolTip": "Interfaces\\IHazardWorkStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IDiagnosis.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IDiagnosis.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IDiagnosis.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IDiagnosis.cs",
+              "RelativeToolTip": "Interfaces\\IDiagnosis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IDepartment.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IDepartment.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IDepartment.cs",
+              "RelativeToolTip": "Interfaces\\IDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IContract.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IContract.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IContract.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IContract.cs",
+              "RelativeToolTip": "Interfaces\\IContract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IClinic.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IClinic.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IClinic.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IClinic.cs",
+              "RelativeToolTip": "Interfaces\\IClinic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IBuilding.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IBuilding.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IBuilding.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IBuilding.cs",
+              "RelativeToolTip": "Interfaces\\IBuilding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IAnalysis.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IAnalysis.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IAnalysis.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Interfaces\\IAnalysis.cs",
+              "RelativeToolTip": "Interfaces\\IAnalysis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SupportSpecialization.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\SupportSpecialization.cs",
+              "RelativeDocumentMoniker": "Enums\\SupportSpecialization.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\SupportSpecialization.cs",
+              "RelativeToolTip": "Enums\\SupportSpecialization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SpecializationDep.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\SpecializationDep.cs",
+              "RelativeDocumentMoniker": "Enums\\SpecializationDep.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\SpecializationDep.cs",
+              "RelativeToolTip": "Enums\\SpecializationDep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MedicalSpecialization.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\MedicalSpecialization.cs",
+              "RelativeDocumentMoniker": "Enums\\MedicalSpecialization.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\MedicalSpecialization.cs",
+              "RelativeToolTip": "Enums\\MedicalSpecialization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LabProfileType.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\LabProfileType.cs",
+              "RelativeDocumentMoniker": "Enums\\LabProfileType.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\LabProfileType.cs",
+              "RelativeToolTip": "Enums\\LabProfileType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "HazardType.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\HazardType.cs",
+              "RelativeDocumentMoniker": "Enums\\HazardType.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\HazardType.cs",
+              "RelativeToolTip": "Enums\\HazardType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AcademicTitle.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\AcademicTitle.cs",
+              "RelativeDocumentMoniker": "Enums\\AcademicTitle.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\AcademicTitle.cs",
+              "RelativeToolTip": "Enums\\AcademicTitle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AcademicDegree.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\AcademicDegree.cs",
+              "RelativeDocumentMoniker": "Enums\\AcademicDegree.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Enums\\AcademicDegree.cs",
+              "RelativeToolTip": "Enums\\AcademicDegree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Ward.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Models\\Ward.cs",
+              "RelativeDocumentMoniker": "Models\\Ward.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Models\\Ward.cs",
+              "RelativeToolTip": "Models\\Ward.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA7wDsAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TreatmentRecord.cs",
+              "DocumentMoniker": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Models\\TreatmentRecord.cs",
+              "RelativeDocumentMoniker": "Models\\TreatmentRecord.cs",
+              "ToolTip": "C:\\Users\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\OneDrive\\Desktop\\\u0416\u0438\u0437\u043D\u044C\\\u0420\u0435\u0437\u044E\u043C\u0435\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\WPFCourseWorkAgain\\Models\\TreatmentRecord.cs",
+              "RelativeToolTip": "Models\\TreatmentRecord.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwD0AAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD9SURBVDhP7Y\u002B9asJgGIWfRD6LEPACCgWhQeykEKSjY8gFxD8QHMS1t\u002BFgcXFz6FakSG/AG9BOksUM0qHtUhqKkEmQ16H1Q6Q0uPtMB87hvOeFM5rF20JaTy0pDApi39tSH9dl70XrSPKDvBxrAAMgeA\u002BkNqlRvizTLrbJXmRZfi2plqpGtI7EGTn7vCadShPehQYAneeOeA\u002BexHGsmw/5b4EJMP\u002BY4167WJb103gCJoAyFcpUxx78XnRGDpvthlw/p/XhCprjpviP/p/zSXjBAJi9zqQxaeDaLv6Nj0opgs\u002BA7m038SUdmIZTGb4MWX2vyKgMlasKPa\u002BXWHAGdt/Acu2QGdhLAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-12T06:59:28.842Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 58,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{588470cc-84f8-4a57-9ac4-86bca0625ff4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

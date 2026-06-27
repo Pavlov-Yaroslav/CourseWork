@@ -1,0 +1,67 @@
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.exe.config
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.exe
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.pdb
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\HospitalStructureWindow.baml
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\MainWindow.baml
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\HospitalStructureWindow.g.cs
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\MainWindow.g.cs
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\App.g.cs
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain_MarkupCompile.cache
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.g.resources
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.Properties.Resources.resources
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.GenerateResource.cache
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.exe
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.pdb
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.exe.config
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\PatientManagementWindow.baml
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\PatientManagementWindow.g.cs
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\StaffManagementWindow.baml
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\StaffManagementWindow.g.cs
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\PlacementOverviewWindow.baml
+C:\Users\Ярослав\source\repos\WPFCourseWorkAgain\obj\Debug\PlacementOverviewWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.exe.config
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.exe
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.pdb
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.AssemblyReference.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\HospitalStructureWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\MainWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\PatientManagementWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\PlacementOverviewWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\StaffManagementWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\HospitalStructureWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\MainWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\PatientManagementWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\PlacementOverviewWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\StaffManagementWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\App.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain_MarkupCompile.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.g.resources
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.Properties.Resources.resources
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.GenerateResource.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.exe
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Программирование\Старые практики\Курсач\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.pdb
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.exe.config
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.exe
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\bin\Debug\WPFCourseWorkAgain.pdb
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.AssemblyReference.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\HospitalStructureWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\MainWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\PatientManagementWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\PlacementOverviewWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\StaffManagementWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\HospitalStructureWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\MainWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\PatientManagementWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\PlacementOverviewWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\StaffManagementWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\App.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain_MarkupCompile.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.g.resources
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.Properties.Resources.resources
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.GenerateResource.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.exe
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Курсовая\WPFCourseWorkAgain\obj\Debug\WPFCourseWorkAgain.pdb
